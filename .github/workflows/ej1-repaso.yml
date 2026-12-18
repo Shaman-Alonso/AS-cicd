@@ -11,10 +11,10 @@ jobs:
     
     steps:
       - name: Descargar código
-      - uses: actions/checkout@v4
+        uses: actions/checkout@v4
 
       - name: Descargar pytest
-      - run: pip install pytest
+        run: pip install pytest
 
       - name: Utilizar pytest
-      - run: pytest test.py
+        run: pytest test.py
